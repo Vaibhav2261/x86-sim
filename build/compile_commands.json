@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/git/build",
+  "command": "C:\\MinGW\\bin\\g++.exe  @CMakeFiles/instructions_lib.dir/includes_CXX.rsp -g -std=gnu++1z -o CMakeFiles\\instructions_lib.dir\\src\\instructions.cpp.obj -c D:\\git\\x86-Simulator\\src\\instructions.cpp",
+  "file": "D:/git/x86-Simulator/src/instructions.cpp",
+  "output": "CMakeFiles/instructions_lib.dir/src/instructions.cpp.obj"
+},
+{
+  "directory": "D:/git/build",
+  "command": "C:\\MinGW\\bin\\g++.exe  @CMakeFiles/simulator.dir/includes_CXX.rsp -g -std=gnu++1z -o CMakeFiles\\simulator.dir\\src\\main.cpp.obj -c D:\\git\\x86-Simulator\\src\\main.cpp",
+  "file": "D:/git/x86-Simulator/src/main.cpp",
+  "output": "CMakeFiles/simulator.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/git/build",
+  "command": "C:\\MinGW\\bin\\g++.exe  @CMakeFiles/simulator.dir/includes_CXX.rsp -g -std=gnu++1z -o CMakeFiles\\simulator.dir\\src\\simulator.cpp.obj -c D:\\git\\x86-Simulator\\src\\simulator.cpp",
+  "file": "D:/git/x86-Simulator/src/simulator.cpp",
+  "output": "CMakeFiles/simulator.dir/src/simulator.cpp.obj"
+},
+{
+  "directory": "D:/git/build",
+  "command": "C:\\MinGW\\bin\\g++.exe  @CMakeFiles/simulator.dir/includes_CXX.rsp -g -std=gnu++1z -o CMakeFiles\\simulator.dir\\src\\memory.cpp.obj -c D:\\git\\x86-Simulator\\src\\memory.cpp",
+  "file": "D:/git/x86-Simulator/src/memory.cpp",
+  "output": "CMakeFiles/simulator.dir/src/memory.cpp.obj"
+},
+{
+  "directory": "D:/git/build",
+  "command": "C:\\MinGW\\bin\\g++.exe  @CMakeFiles/simulator.dir/includes_CXX.rsp -g -std=gnu++1z -o CMakeFiles\\simulator.dir\\src\\instructions.cpp.obj -c D:\\git\\x86-Simulator\\src\\instructions.cpp",
+  "file": "D:/git/x86-Simulator/src/instructions.cpp",
+  "output": "CMakeFiles/simulator.dir/src/instructions.cpp.obj"
+}
+]

@@ -1,0 +1,2 @@
+C:\MinGW\bin\ar.exe qc libinstructions_lib.a CMakeFiles/instructions_lib.dir/src/instructions.cpp.obj
+C:\MinGW\bin\ranlib.exe libinstructions_lib.a

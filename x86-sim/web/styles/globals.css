@@ -1,0 +1,4 @@
+html,body,#__next{height:100%}
+body{margin:0;padding:20px;background:#f6f8fa;color:#111}
+button{padding:6px 10px}
+textarea{border:1px solid #ccc}
